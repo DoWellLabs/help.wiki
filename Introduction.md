@@ -1,4 +1,4 @@
-UX Living Lab belongs to DoWell Research; a global User Experience research team. 
+[UX Living Lab](https://uxlivinglab.com) belongs to [DoWell Research](https://dowellresearch.uk); a global [user expereince research](https://en.wikipedia.org/wiki/User_research) team. 
 
 DoWell registered its companies in the UK (Dowell Research UK Ltd), Singapore (DoWell Research Pte Ltd), Germany (DoWell Research GmbH), Australia (DoWell Research Pty Ltd) and India (D'Well Informatics and Services Pvt Ltd). Also have offices in Chicago, USA and Brisbane Australia. 
 
