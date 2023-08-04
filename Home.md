@@ -5,5 +5,3 @@ DoWell registered its companies in the UK ([Dowell Research UK Ltd](## "[DoWell 
 We started our journey in 1995 as a startup and established in management consulting and user experience research. We are a highly-rated UX research partner for Google, Spotify and many more global brands. Our field research team operates from 125 locations globally.
 
 Standing on this research background, we are now translating our knowledge base to management products for tiny, small and medium sectors globally.
-
-[hover text](## "your hover text")
